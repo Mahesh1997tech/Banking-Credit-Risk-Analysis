@@ -1,0 +1,26 @@
+Branch_ID,Branch_Name,City,State,Region_ID
+101,Bengaluru MG Road,Bengaluru,Karnataka,2
+102,Whitefield,Bengaluru,Karnataka,2
+103,Electronic City,Bengaluru,Karnataka,2
+104,Mysuru Central,Mysuru,Karnataka,2
+105,Mangaluru,Mangaluru,Karnataka,2
+106,Chennai Central,Chennai,Tamil Nadu,2
+107,Coimbatore,Coimbatore,Tamil Nadu,2
+108,Madurai,Madurai,Tamil Nadu,2
+109,Hyderabad Main,Hyderabad,Telangana,2
+110,Visakhapatnam,Visakhapatnam,Andhra Pradesh,3
+111,Mumbai Andheri,Mumbai,Maharashtra,4
+112,Pune City,Pune,Maharashtra,4
+113,Nagpur,Nagpur,Maharashtra,4
+114,Ahmedabad CG Road,Ahmedabad,Gujarat,4
+115,Surat,Surat,Gujarat,4
+116,Delhi Connaught Place,Delhi,Delhi,1
+117,Noida Sector 18,Noida,Uttar Pradesh,1
+118,Gurugram Cyber City,Gurugram,Haryana,1
+119,Jaipur Central,Jaipur,Rajasthan,1
+120,Chandigarh,Chandigarh,Chandigarh,1
+121,Bhopal,Bhopal,Madhya Pradesh,5
+122,Indore,Indore,Madhya Pradesh,5
+123,Raipur,Raipur,Chhattisgarh,5
+124,Lucknow Hazratganj,Lucknow,Uttar Pradesh,5
+125,Patna Main,Patna,Bihar,3

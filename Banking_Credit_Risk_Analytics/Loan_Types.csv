@@ -1,0 +1,6 @@
+Loan_Type_ID,Loan_Type,Interest_Rate,Minimum_Loan_Amount,Maximum_Loan_Amount,Maximum_Tenure_Months
+1,Personal Loan,12.5,50000,1000000,60
+2,Home Loan,8.75,500000,10000000,360
+3,Auto Loan,9.5,100000,2500000,84
+4,Education Loan,7.8,100000,3000000,120
+5,Business Loan,11.25,200000,5000000,180
